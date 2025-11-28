@@ -12,14 +12,30 @@
   border-radius: 10px;
   padding: 20px;
 }
+.input-container {
+  padding-left: 20px;
+}
+@media (min-width: 768px) {
+  .input-container {
+    padding-left: 60px;
+  }
+}
+.text-input {
+  outline: none;
+  width: 40%;
+  margin-right: 5px;
+}
 .unordered-list-container {
   list-style-type: none;
-  padding-left: 0;
-  padding: 20px;
+  padding-left: 20px;
+  padding-right: 20px;
+  overflow-y: auto;
+  height: 60vh;
 }
 @media (min-width: 768px) {
   .unordered-list-container {
-    padding: 60px;
+    padding-left: 60px;
+    padding-right: 60px;
   }
 }
 .heading {
